@@ -1,0 +1,6 @@
+{
+  "name": "AP Excise Crime Records Management System",
+  "description": "Single-page Crime Records Management System for an Andhra Pradesh Prohibition & Excise Station with local storage, search, filtering, Google Sheets CSV export, Google Docs report export, print layout, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
